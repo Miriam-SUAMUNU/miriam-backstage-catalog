@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: miriam-alb
+  title: Miriam ALB
+  description: Application Load Balancer du TP AWS Autoscaling
+  tags:
+    - aws
+    - alb
+    - terraform
+  links:
+    - url: http://insset-ccm-alb-2127731629.us-east-1.elb.amazonaws.com/
+      title: Restaurant Website
+      icon: web
+spec:
+  type: load-balancer
+  owner: group:default/students
